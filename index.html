@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طلب حذف الحساب - شركة المساعد</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0f2b4d 0%, #1e3c72 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 16px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 25px;
+        }
+
+        .section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .section h2 {
+            color: #1e3c72;
+            font-size: 22px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2 .icon {
+            font-size: 24px;
+        }
+
+        .steps {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 16px;
+            margin-top: 15px;
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .step:last-child {
+            margin-bottom: 0;
+        }
+
+        .step-number {
+            background: #1e3c72;
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+            line-height: 1.5;
+            color: #333;
+        }
+
+        .email-box {
+            background: #e8f0fe;
+            padding: 15px 20px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .email-box a {
+            color: #1e3c72;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .email-box a:hover {
+            text-decoration: underline;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .info-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .info-card .emoji {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .info-card h3 {
+            color: #1e3c72;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .info-card p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .info-card a {
+            color: #1e3c72;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .info-card a:hover {
+            text-decoration: underline;
+        }
+
+        .warning-box {
+            background: #fff3e0;
+            border-right: 4px solid #ff9800;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .warning-box p {
+            color: #856404;
+            margin: 5px 0;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .data-table td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .data-table td:first-child {
+            font-weight: 600;
+            width: 40%;
+            color: #1e3c72;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .badge-deleted {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .badge-retained {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .footer a {
+            color: #1e3c72;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .content {
+                padding: 25px;
+            }
+            .header {
+                padding: 30px 20px;
+            }
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1>🗑️ طلب حذف الحساب</h1>
+                <p>شركة المساعد - بياناتك في أمان، وبإدارتك الكاملة</p>
+            </div>
+
+            <div class="content">
+                <!-- How to Request Deletion Section -->
+                <div class="section">
+                    <h2>
+                        <span class="icon">📧</span>
+                        كيفية طلب حذف الحساب
+                    </h2>
+                    <p style="margin-bottom: 15px;">لحذف حسابك وجميع البيانات المرتبطة به، اتبع الخطوات التالية:</p>
+                    
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">١</div>
+                            <div class="step-content">
+                                <strong>أرسل بريداً إلكترونياً</strong> إلى <strong>helpercompaney@gmail.com</strong>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">٢</div>
+                            <div class="step-content">
+                                <strong>قم بتضمين المعلومات التالية</strong> في بريدك الإلكتروني:<br>
+                                • الموضوع: "طلب حذف الحساب - [اسم التطبيق]"<br>
+                                • عنوان البريد الإلكتروني المسجل<br>
+                                • الاسم الكامل (إن وجد)<br>
+                                • سبب الحذف (اختياري)
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">٣</div>
+                            <div class="step-content">
+                                <strong>انتظر عملية التحقق</strong> - سيتواصل معك فريقنا خلال ٢-٣ أيام عمل للتحقق من هويتك وتأكيد طلب الحذف.
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">٤</div>
+                            <div class="step-content">
+                                <strong>تأكيد حذف الحساب</strong> - بعد التحقق، سيتم حذف حسابك وجميع البيانات المرتبطة به بشكل نهائي. ستتلقى بريداً إلكترونياً للتأكيد.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="email-box">
+                        📧 أرسل طلب الحذف إلى:<br>
+                        <a href="mailto:helpercompaney@gmail.com?subject=طلب حذف الحساب&body=الرجاء حذف حسابي.%0A%0Aالبريد الإلكتروني المسجل: %0Aالاسم الكامل: %0Aالسبب (اختياري):">
+                            helpercompaney@gmail.com
+                        </a>
+                    </div>
+
+                    <div class="warning-box">
+                        <p>⚠️ <strong>ملاحظة مهمة:</strong> حذف الحساب نهائي ولا يمكن التراجع عنه. ستتم إزالة جميع بياناتك من أنظمتنا خلال ٣٠ يوماً من التحقق.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Information Section -->
+                <div class="section">
+                    <h2>
+                        <span class="icon">📞</span>
+                        معلومات الاتصال
+                    </h2>
+                    <div class="info-grid">
+                        <div class="info-card">
+                            <div class="emoji">📧</div>
+                            <h3>الدعم عبر البريد الإلكتروني</h3>
+                            <p><a href="mailto:helpercompaney@gmail.com">helpercompaney@gmail.com</a></p>
+                            <p style="font-size: 13px; margin-top: 5px;">لطلبات الحذف والاستفسارات العامة</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="emoji">📞</div>
+                            <h3>الدعم الهاتفي</h3>
+                            <p><strong>+966 5 1234 5678</strong></p>
+                            <p style="font-size: 13px;">الأحد - الخميس: ٩:٠٠ ص - ٥:٠٠ م</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="emoji">🏢</div>
+                            <h3>العنوان</h3>
+                            <p>شركة المساعد<br>شارع الملك فهد<br>برج الأعمال، الطابق ١٠<br>الرياض، المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alternative Deletion Option Section -->
+                <div class="section">
+                    <h2>
+                        <span class="icon">📱</span>
+                        طريقة بديلة: الحذف من الصفحة الرئيسية للتطبيق
+                    </h2>
+                    <p>يمكنك أيضاً طلب حذف الحساب مباشرة من داخل التطبيق:</p>
+                    <div class="steps" style="margin-top: 10px;">
+                        <div class="step">
+                            <div class="step-number">١</div>
+                            <div class="step-content">افتح التطبيق وانتقل إلى <strong>الصفحة الرئيسية</strong></div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">٢</div>
+                            <div class="step-content">اذهب إلى <strong>الإعدادات</strong> ← <strong>إعدادات الحساب</strong></div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">٣</div>
+                            <div class="step-content">انقر على <strong>"حذف الحساب"</strong> أو <strong>"طلب حذف الحساب"</strong></div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">٤</div>
+                            <div class="step-content">اتبع التعليمات لتقديم طلب الحذف</div>
+                        </div>
+                    </div>
+                    <p style="margin-top: 15px; font-size: 14px; color: #666;">💡 <strong>ملاحظة:</strong> استخدام خيار الحذف داخل التطبيق هو أسرع طريقة لتقديم طلبك.</p>
+                </div>
+
+                <!-- Data Deletion Details Section -->
+                <div class="section">
+                    <h2>
+                        <span class="icon">🗂️</span>
+                        البيانات التي سيتم حذفها
+                    </h2>
+                    <table class="data-table">
+                        <tr>
+                            <td>بيانات تسجيل الدخول (البريد الإلكتروني، كلمة المرور)</td>
+                            <td><span class="badge badge-deleted">✓ يتم حذفها نهائياً</span></td>
+                        </tr>
+                        <tr>
+                            <td>معلومات الملف الشخصي</td>
+                            <td><span class="badge badge-deleted">✓ يتم حذفها نهائياً</span></td>
+                        </tr>
+                        <tr>
+                            <td>سجل الاستخدام والنشاط داخل التطبيق</td>
+                            <td><span class="badge badge-deleted">✓ يتم حذفه نهائياً</span></td>
+                        </tr>
+                        <tr>
+                            <td>المحتوى الذي أنشأه المستخدم</td>
+                            <td><span class="badge badge-deleted">✓ يتم حذفه نهائياً</span></td>
+                        </tr>
+                        <tr>
+                            <td>سجل المشتريات والمعاملات</td>
+                            <td><span class="badge badge-retained">✗ يتم الاحتفاظ بها (بدون هوية) للأغراض القانونية</span></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Retention Period Section -->
+                <div class="section">
+                    <h2>
+                        <span class="icon">⏱️</span>
+                        فترة الاحتفاظ بالبيانات
+                    </h2>
+                    <div class="steps">
+                        <p><strong>مدة عملية التحقق:</strong> ٢-٣ أيام عمل</p>
+                        <p><strong>مدة حذف البيانات:</strong> خلال ٣٠ يوماً بعد التحقق</p>
+                        <p><strong>بريد التأكيد:</strong> يتم إرساله عند اكتمال عملية الحذف</p>
+                    </div>
+                    <p style="margin-top: 15px; font-size: 14px; color: #666;">📋 <strong>ملاحظة:</strong> قد يتم الاحتفاظ ببعض البيانات مجهولة المصدر للأغراض القانونية أو الضريبية أو لمنع الاحتيال وفقاً للمتطلبات القانونية.</p>
+                </div>
+
+                <!-- Verification Process Section -->
+                <div class="section">
+                    <h2>
+                        <span class="icon">✅</span>
+                        عملية التحقق من الهوية
+                    </h2>
+                    <div class="steps">
+                        <p>لحماية حسابك ومنع الحذف غير المصرح به، سنقوم بالتحقق من هويتك من خلال:</p>
+                        <ul style="margin-right: 30px; margin-top: 10px;">
+                            <li>الرد من البريد الإلكتروني المسجل في حسابك</li>
+                            <li>تأكيد بعض المعلومات المتعلقة بحسابك</li>
+                            <li>قد نتواصل معك هاتفياً لمزيد من التأكيد إذا لزم الأمر</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>© ٢٠٢٥ شركة المساعد. جميع الحقوق محفوظة.</p>
+                <p style="margin-top: 5px; font-size: 12px;">للاستفسارات المتعلقة بالخصوصية، تواصل معنا على <a href="mailto:helpercompaney@gmail.com">helpercompaney@gmail.com</a></p>
+                <p style="margin-top: 5px; font-size: 12px;">آخر تحديث: مارس ٢٠٢٥</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

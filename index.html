@@ -3,12 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>طلب حذف الحساب - شركة المساعد</title>
+    <title>حذف الحساب - شركة المساعد</title>
     <style>
         * {
             margin: 0;
             padding: 0;
-;
             box-sizing: border-box;
         }
 
@@ -115,25 +114,6 @@
             color: #333;
         }
 
-        .email-box {
-            background: #e8f0fe;
-            padding: 15px 20px;
-            border-radius: 12px;
-            text-align: center;
-            margin: 20px 0;
-        }
-
-        .email-box a {
-            color: #1e3c72;
-            font-size: 20px;
-            font-weight: bold;
-            text-decoration: none;
-        }
-
-        .email-box a:hover {
-            text-decoration: underline;
-        }
-
         .info-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -217,11 +197,6 @@
             color: #155724;
         }
 
-        .badge-retained {
-            background: #fff3cd;
-            color: #856404;
-        }
-
         .footer {
             text-align: center;
             padding: 20px;
@@ -234,6 +209,14 @@
         .footer a {
             color: #1e3c72;
             text-decoration: none;
+        }
+
+        .highlight {
+            background: #e8f0fe;
+            border-radius: 12px;
+            padding: 4px 10px;
+            font-weight: 600;
+            color: #1e3c72;
         }
 
         @media (max-width: 600px) {
@@ -254,181 +237,210 @@
         <div class="card">
             <div class="header">
                 <h1>🗑️ طلب حذف الحساب</h1>
-                <p>شركة المساعد - بياناتك في أمان، وبإدارتك الكاملة</p>
+                <p>شركة المساعد — بياناتك في أمان، والحذف بنقرة واحدة</p>
             </div>
 
             <div class="content">
-                <!-- How to Request Deletion Section -->
+                <!-- MAIN DELETION FLOW: ACCOUNT TAB BUTTON -->
                 <div class="section">
                     <h2>
-                        <span class="icon">📧</span>
-                        كيفية طلب حذف الحساب
+                        <span class="icon">🔘</span>
+                        حذف الحساب عبر التطبيق (الطريقة الرسمية)
                     </h2>
-                    <p style="margin-bottom: 15px;">لحذف حسابك وجميع البيانات المرتبطة به، اتبع الخطوات التالية:</p>
+                    <p style="margin-bottom: 15px;">يمكنك حذف حسابك نهائياً بسهولة من خلال التطبيق. اتبع الخطوات التالية:</p>
                     
                     <div class="steps">
                         <div class="step">
                             <div class="step-number">١</div>
                             <div class="step-content">
-                                <strong>أرسل بريداً إلكترونياً</strong> إلى <strong>helpercompaney@gmail.com</strong>
+                                <strong>انتقل إلى علامة تبويب "الحساب"</strong> داخل التطبيق الرئيسي.
                             </div>
                         </div>
                         <div class="step">
                             <div class="step-number">٢</div>
                             <div class="step-content">
-                                <strong>قم بتضمين المعلومات التالية</strong> في بريدك الإلكتروني:<br>
-                                • الموضوع: "طلب حذف الحساب - [اسم التطبيق]"<br>
-                                • عنوان البريد الإلكتروني المسجل<br>
-                                • الاسم الكامل (إن وجد)<br>
-                                • سبب الحذف (اختياري)
+                                <strong>اضغط على زر "حذف الحساب"</strong> — ستجد الزر في قسم إعدادات الحساب أو أسفل الصفحة.
                             </div>
                         </div>
                         <div class="step">
                             <div class="step-number">٣</div>
                             <div class="step-content">
-                                <strong>انتظر عملية التحقق</strong> - سيتواصل معك فريقنا خلال ٢-٣ أيام عمل للتحقق من هويتك وتأكيد طلب الحذف.
+                                <strong>أدخل اسمك وسبب الحذف</strong> في الشاشة الجديدة (الحقول مطلوبة لتوثيق الطلب وتحسين خدماتنا).
                             </div>
                         </div>
                         <div class="step">
                             <div class="step-number">٤</div>
                             <div class="step-content">
-                                <strong>تأكيد حذف الحساب</strong> - بعد التحقق، سيتم حذف حسابك وجميع البيانات المرتبطة به بشكل نهائي. ستتلقى بريداً إلكترونياً للتأكيد.
+                                <strong>عملية التحقق من الهوية</strong> — سنقوم بالتحقق من ملكية الحساب عبر رمز تأكيدي أو البريد الإلكتروني المرتبط لضمان الأمان.
                             </div>
                         </div>
-                    </div>
-
-                    <div class="email-box">
-                        📧 أرسل طلب الحذف إلى:<br>
-                        <a href="mailto:helpercompaney@gmail.com?subject=طلب حذف الحساب&body=الرجاء حذف حسابي.%0A%0Aالبريد الإلكتروني المسجل: %0Aالاسم الكامل: %0Aالسبب (اختياري):">
-                            helpercompaney@gmail.com
-                        </a>
+                        <div class="step">
+                            <div class="step-number">٥</div>
+                            <div class="step-content">
+                                <strong>إتمام الحذف بشكل دائم خلال ٢٤ ساعة</strong> — بعد التحقق الناجح، يتم حذف جميع بياناتك بشكل نهائي خلال 24 ساعة.
+                            </div>
+                        </div>
                     </div>
 
                     <div class="warning-box">
-                        <p>⚠️ <strong>ملاحظة مهمة:</strong> حذف الحساب نهائي ولا يمكن التراجع عنه. ستتم إزالة جميع بياناتك من أنظمتنا خلال ٣٠ يوماً من التحقق.</p>
+                        <p>⚠️ <strong>تنبيه هام:</strong> عملية الحذف نهائية ولا يمكن استرجاع الحساب أو بياناته بعد انتهاء المهلة. تأكد من حفظ أي معلومات مهمة قبل الضغط على زر حذف الحساب.</p>
+                        <p style="margin-top: 8px;">✅ بعد التحقق، يتم الحذف الكامل والنهائي للاسم، تفاصيل الاتصال، الموقع الجغرافي، وكل المحتوى المرتبط بالحساب خلال 24 ساعة.</p>
                     </div>
                 </div>
 
-                <!-- Contact Information Section -->
-                <div class="section">
-                    <h2>
-                        <span class="icon">📞</span>
-                        معلومات الاتصال
-                    </h2>
-                    <div class="info-grid">
-                        <div class="info-card">
-                            <div class="emoji">📧</div>
-                            <h3>الدعم عبر البريد الإلكتروني</h3>
-                            <p><a href="mailto:helpercompaney@gmail.com">helpercompaney@gmail.com</a></p>
-                            <p style="font-size: 13px; margin-top: 5px;">لطلبات الحذف والاستفسارات العامة</p>
-                        </div>
-                        <div class="info-card">
-                            <div class="emoji">📞</div>
-                            <h3>الدعم الهاتفي</h3>
-                            <p><strong>+966 5 1234 5678</strong></p>
-                            <p style="font-size: 13px;">الأحد - الخميس: ٩:٠٠ ص - ٥:٠٠ م</p>
-                        </div>
-                        <div class="info-card">
-                            <div class="emoji">🏢</div>
-                            <h3>العنوان</h3>
-                            <p>شركة المساعد<br>شارع الملك فهد<br>برج الأعمال، الطابق ١٠<br>الرياض، المملكة العربية السعودية</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Alternative Deletion Option Section -->
-                <div class="section">
-                    <h2>
-                        <span class="icon">📱</span>
-                        طريقة بديلة: الحذف من الصفحة الرئيسية للتطبيق
-                    </h2>
-                    <p>يمكنك أيضاً طلب حذف الحساب مباشرة من داخل التطبيق:</p>
-                    <div class="steps" style="margin-top: 10px;">
-                        <div class="step">
-                            <div class="step-number">١</div>
-                            <div class="step-content">افتح التطبيق وانتقل إلى <strong>الصفحة الرئيسية</strong></div>
-                        </div>
-                        <div class="step">
-                            <div class="step-number">٢</div>
-                            <div class="step-content">اذهب إلى <strong>الإعدادات</strong> ← <strong>إعدادات الحساب</strong></div>
-                        </div>
-                        <div class="step">
-                            <div class="step-number">٣</div>
-                            <div class="step-content">انقر على <strong>"حذف الحساب"</strong> أو <strong>"طلب حذف الحساب"</strong></div>
-                        </div>
-                        <div class="step">
-                            <div class="step-number">٤</div>
-                            <div class="step-content">اتبع التعليمات لتقديم طلب الحذف</div>
-                        </div>
-                    </div>
-                    <p style="margin-top: 15px; font-size: 14px; color: #666;">💡 <strong>ملاحظة:</strong> استخدام خيار الحذف داخل التطبيق هو أسرع طريقة لتقديم طلبك.</p>
-                </div>
-
-                <!-- Data Deletion Details Section -->
+                <!-- WHAT DATA IS DELETED PERMANENTLY (within 24h) -->
                 <div class="section">
                     <h2>
                         <span class="icon">🗂️</span>
-                        البيانات التي سيتم حذفها
+                        البيانات التي تُحذف نهائياً خلال ٢٤ ساعة
                     </h2>
                     <table class="data-table">
                         <tr>
-                            <td>بيانات تسجيل الدخول (البريد الإلكتروني، كلمة المرور)</td>
-                            <td><span class="badge badge-deleted">✓ يتم حذفها نهائياً</span></td>
+                            <td>بيانات الاسم الكامل</td>
+                            <td><span class="badge badge-deleted">✓ تُحذف بالكامل</span></td>
                         </tr>
                         <tr>
-                            <td>معلومات الملف الشخصي</td>
-                            <td><span class="badge badge-deleted">✓ يتم حذفها نهائياً</span></td>
+                            <td>تفاصيل الاتصال (البريد الإلكتروني، رقم الجوال)</td>
+                            <td><span class="badge badge-deleted">✓ تُحذف بالكامل</span></td>
                         </tr>
                         <tr>
-                            <td>سجل الاستخدام والنشاط داخل التطبيق</td>
-                            <td><span class="badge badge-deleted">✓ يتم حذفه نهائياً</span></td>
+                            <td>الموقع الجغرافي (السجل والعناوين المحفوظة)</td>
+                            <td><span class="badge badge-deleted">✓ يُحذف بالكامل</span></td>
                         </tr>
                         <tr>
-                            <td>المحتوى الذي أنشأه المستخدم</td>
-                            <td><span class="badge badge-deleted">✓ يتم حذفه نهائياً</span></td>
+                            <td>بيانات تسجيل الدخول وكلمة المرور</td>
+                            <td><span class="badge badge-deleted">✓ تُحذف بالكامل</span></td>
                         </tr>
                         <tr>
-                            <td>سجل المشتريات والمعاملات</td>
-                            <td><span class="badge badge-retained">✗ يتم الاحتفاظ بها (بدون هوية) للأغراض القانونية</span></td>
+                            <td>سجل النشاط، الطلبات، والتفضيلات داخل التطبيق</td>
+                            <td><span class="badge badge-deleted">✓ يُحذف بالكامل</span></td>
+                        </tr>
+                        <tr>
+                            <td>المحتوى الذي أنشأه المستخدم (صور، تعليقات، تقييمات)</td>
+                            <td><span class="badge badge-deleted">✓ يُحذف بالكامل</span></td>
                         </tr>
                     </table>
+                    <p style="margin-top: 15px; font-size: 14px; background:#f0f7ff; padding:10px; border-radius:12px;">
+                        📌 <strong>تأكيد الحذف:</strong> بمجرد اكتمال التحقق، يتم حذف جميع البيانات المذكورة أعلاه (الاسم، تفاصيل الاتصال، الموقع، وكل شيء) بشكل دائم وآمن خلال <strong>24 ساعة</strong>. لا نحتفظ بأي نسخة احتياطية شخصية بعد انتهاء المهلة.
+                    </p>
                 </div>
 
-                <!-- Retention Period Section -->
+                <!-- VERIFICATION + TIMELINE DETAILS -->
                 <div class="section">
                     <h2>
                         <span class="icon">⏱️</span>
-                        فترة الاحتفاظ بالبيانات
+                        آلية التحقق ومدة الحذف
                     </h2>
                     <div class="steps">
-                        <p><strong>مدة عملية التحقق:</strong> ٢-٣ أيام عمل</p>
-                        <p><strong>مدة حذف البيانات:</strong> خلال ٣٠ يوماً بعد التحقق</p>
-                        <p><strong>بريد التأكيد:</strong> يتم إرساله عند اكتمال عملية الحذف</p>
+                        <p><strong>• بعد الضغط على "حذف الحساب" وإدخال الاسم والسبب:</strong> يظهر طلب التحقق.</p>
+                        <p><strong>• خطوة التحقق:</strong> نرسل رمز تحقق إلى البريد الإلكتروني أو رقم الجوال المرتبط بالحساب. يتم إدخال الرقم داخل التطبيق لإثبات الهوية.</p>
+                        <p><strong>• بعد التحقق الناجح:</strong> يبدأ العد التنازلي لحذف البيانات بالكامل.</p>
+                        <p><strong>• وقت الحذف النهائي:</strong> خلال <span class="highlight">٢٤ ساعة</span> من التحقق، تتم إزالة الاسم، تفاصيل الاتصال، الموقع، وسجل الاستخدام بشكل نهائي ولا رجعة فيه.</p>
+                        <p><strong>• إشعار الإكمال:</strong> سيتم إرسال بريد إلكتروني تأكيدي إلى العنوان المسجل (قبل حذفه) يفيد بإتمام مسح جميع البيانات.</p>
                     </div>
-                    <p style="margin-top: 15px; font-size: 14px; color: #666;">📋 <strong>ملاحظة:</strong> قد يتم الاحتفاظ ببعض البيانات مجهولة المصدر للأغراض القانونية أو الضريبية أو لمنع الاحتيال وفقاً للمتطلبات القانونية.</p>
                 </div>
 
-                <!-- Verification Process Section -->
+                <!-- SUPPORT & CONTACT (if user needs help with button) -->
                 <div class="section">
                     <h2>
-                        <span class="icon">✅</span>
-                        عملية التحقق من الهوية
+                        <span class="icon">📞</span>
+                        مساعدة إضافية
+                    </h2>
+                    <div class="info-grid">
+                        <div class="info-card">
+                            <div class="emoji">❓</div>
+                            <h3>زر الحذف غير ظاهر؟</h3>
+                            <p>تأكد من تحديث التطبيق إلى آخر إصدار. زر "حذف الحساب" موجود ضمن علامة تبويب الحساب → إعدادات متقدمة.</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="emoji">📧</div>
+                            <h3>الدعم الفني</h3>
+                            <p><a href="mailto:helpercompaney@gmail.com">helpercompaney@gmail.com</a></p>
+                            <p style="font-size: 13px;">للاستفسارات حول عملية الحذف أو التحقق</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="emoji">📱</div>
+                            <h3>مشكلة في التحقق؟</h3>
+                            <p>يمكنك التواصل مع فريق الدعم لحل أي عائق خلال خطوة تأكيد الهوية.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ALTERNATIVE / BACKUP METHOD (email) but clearly secondary -->
+                <div class="section">
+                    <h2>
+                        <span class="icon">📧</span>
+                        طريقة بديلة (عند تعذر استخدام التطبيق)
+                    </h2>
+                    <p>إذا كنت تواجه مشكلة في الوصول إلى زر "حذف الحساب" أو لا تستطيع تسجيل الدخول، يمكنك تقديم الطلب عبر البريد الإلكتروني مع المعلومات التالية:</p>
+                    <div class="steps" style="margin-top: 10px;">
+                        <div class="step">
+                            <div class="step-number">١</div>
+                            <div class="step-content">أرسل بريداً إلى <strong>helpercompaney@gmail.com</strong> بعنوان "طلب حذف الحساب - اسم المستخدم".</div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">٢</div>
+                            <div class="step-content">أرفق <strong>اسمك الكامل، البريد الإلكتروني المسجل، وسبب الحذف</strong> (مطلوب للتحقق).</div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">٣</div>
+                            <div class="step-content">بعد استلام الطلب، سيتواصل معك فريقنا للتحقق من ملكية الحساب خلال يوم عمل.</div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">٤</div>
+                            <div class="step-content">بعد التحقق، سيتم حذف البيانات (الاسم، تفاصيل الاتصال، الموقع، وكل شيء) خلال 24 ساعة.</div>
+                        </div>
+                    </div>
+                    <div class="email-box" style="background:#e8f0fe; padding:12px; border-radius:12px; text-align:center; margin-top:15px;">
+                        📧 للطوارئ: <a href="mailto:helpercompaney@gmail.com?subject=طلب حذف الحساب (بديل)&body=الاسم الكامل:%0Aالبريد الإلكتروني المسجل:%0Aسبب الحذف:%0Aأؤكد أنني صاحب الحساب وأرغب بالحذف النهائي خلال 24 ساعة">helpercompaney@gmail.com</a>
+                    </div>
+                    <p style="margin-top: 15px; font-size: 13px; color: #555;">💡 ملاحظة: الطريقة الموصى بها هي استخدام زر "حذف الحساب" في تبويب الحساب؛ حيث توفر تجربة أسرع وتحققاً فورياً.</p>
+                </div>
+
+                <!-- LEGACY & RETENTION NOTE (only anonymized if required by law but no personal data) -->
+                <div class="section">
+                    <h2>
+                        <span class="icon">⚖️</span>
+                        استثناءات قانونية محدودة
+                    </h2>
+                    <p>بموجب سياسة الخصوصية، لا يتم الاحتفاظ بأي من بيانات الاسم، تفاصيل الاتصال، أو الموقع بعد الحذف خلال 24 ساعة. في حال وجود التزامات قانونية (مثل مكافحة الاحتيال)، قد نحتفظ بسجلات مجهولة المصدر بالكامل دون أي رابط لهويتك.</p>
+                    <div class="warning-box" style="background:#f1f9f1; border-right-color:#2e7d32;">
+                        <p>✅ <strong>ما لا يتم الاحتفاظ به:</strong> اسمك، بريدك الإلكتروني، رقم جوالك، موقعك، بيانات ملفك الشخصي — كلها تُحذف نهائياً.</p>
+                        <p>📌 <strong>فترة الحذف المؤكدة:</strong> ٢٤ ساعة كحد أقصى بعد التحقق من الهوية.</p>
+                    </div>
+                </div>
+
+                <!-- FREQUENTLY ASKED QUESTIONS (inline) -->
+                <div class="section">
+                    <h2>
+                        <span class="icon">❓</span>
+                        أسئلة شائعة حول الحذف
                     </h2>
                     <div class="steps">
-                        <p>لحماية حسابك ومنع الحذف غير المصرح به، سنقوم بالتحقق من هويتك من خلال:</p>
-                        <ul style="margin-right: 30px; margin-top: 10px;">
-                            <li>الرد من البريد الإلكتروني المسجل في حسابك</li>
-                            <li>تأكيد بعض المعلومات المتعلقة بحسابك</li>
-                            <li>قد نتواصل معك هاتفياً لمزيد من التأكيد إذا لزم الأمر</li>
-                        </ul>
+                        <div class="step">
+                            <div class="step-number">س</div>
+                            <div class="step-content"><strong>هل أحتاج إلى إدخال الاسم والسبب في كل مرة؟</strong><br>نعم، عند الضغط على زر "حذف الحساب" في تبويب الحساب، ستنتقل إلى شاشة تطلب إدخال الاسم الكامل وسبب الحذف. هذه خطوة إلزامية لتأكيد هويتك ولتحسين الخدمة.</div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">س</div>
+                            <div class="step-content"><strong>ماذا يحدث بعد التحقق؟</strong><br>بعد التحقق مباشرة، نقوم بجدولة مسح جميع البيانات: الاسم، تفاصيل الاتصال، الموقع، السجلات. تكتمل عملية المسح خلال 24 ساعة، ويتم إخطارك عبر البريد الإلكتروني قبل حذف البريد نفسه.</div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">س</div>
+                            <div class="step-content"><strong>هل يمكنني إلغاء طلب الحذف بعد إدخال الاسم والسبب؟</strong><br>لا يمكن التراجع في عملية حذف الحساب في حال قمت بملأ البيانات وقمت بالموافقه.</div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">س</div>
+                            <div class="step-content"><strong>هل يتم حذف موقعي الجغرافي أيضاً؟</strong><br>نعم، جميع بيانات الموقع المخزنة في حسابك تُحذف نهائياً ولا تبقى أي نسخة منها على خوادمنا بعد 24 ساعة من التحقق.</div>
+                        </div>
                     </div>
                 </div>
             </div>
 
             <div class="footer">
-                <p>© ٢٠٢٥ شركة المساعد. جميع الحقوق محفوظة.</p>
-                <p style="margin-top: 5px; font-size: 12px;">للاستفسارات المتعلقة بالخصوصية، تواصل معنا على <a href="mailto:helpercompaney@gmail.com">helpercompaney@gmail.com</a></p>
-                <p style="margin-top: 5px; font-size: 12px;">آخر تحديث: مارس ٢٠٢٥</p>
+                <p>© ٢٠٢٥ شركة المساعد — جميع الحقوق محفوظة</p>
+                <p style="margin-top: 5px; font-size: 12px;">للاستفسارات المتعلقة بحذف الحساب: <a href="mailto:helpercompaney@gmail.com">helpercompaney@gmail.com</a></p>
+                <p style="margin-top: 5px; font-size: 12px;">آخر تحديث: مارس ٢٠٢٥ | عملية الحذف خلال ٢٤ ساعة بعد التحقق</p>
             </div>
         </div>
     </div>
